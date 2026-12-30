@@ -1,0 +1,9 @@
+Lesson 8 of my Full Stack Mobile App Development course at trainingtrains.com: handling forms and validation.
+
+I built a registration form in Flutter with name, email and password fields. Each field has a validator, and errors show clearly under the field. I tested the empty, wrong-email and short-password cases, then ran flutter analyze.
+
+What I learned: validation is what makes a form usable, not just what makes it look complete.
+
+Code and README: [your repo link]
+
+#Flutter #MobileDevelopment #LearningInPublic #TrainingTrains
